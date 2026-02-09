@@ -107,7 +107,6 @@ abstract class abstract_processor extends process_base {
 
             $response = json_decode($result->get('body')->getContents(), true);
             return $this->handle_api_success($response);
-
         } catch (\Exception $e) {
             return [
                 'success' => false,
